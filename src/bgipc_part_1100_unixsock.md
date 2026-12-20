@@ -79,7 +79,7 @@ Here are the server steps:
 
    int len;
 
-   s = socket(_AF_UNIX_, SOCK_STREAM, 0);
+   s = socket(AF_UNIX, SOCK_STREAM, 0);
    ```
 
    The second argument, `SOCK_STREAM`, tells `socket()` to create a
