@@ -131,7 +131,7 @@ Here are the server steps:
 
    ``` {.c}
    len = sizeof(remote);
-   s2 = accept(s, &remote, &len);
+   s2 = accept(s, (struct sockaddr *)&remote, &len);
    ```
 
    When `accept()` returns, the `remote` variable will be filled with
